@@ -1,0 +1,106 @@
+/* Basic single-column CV styles to match the supplied image. No external fonts; ready for later refinement. */
+:root {
+  --page-width: 700px; /* adjusted to requested 700px */
+  --accent: #0b7a3a; /* green accent */
+  --link: #0b55d6; /* blue for company links */
+  --text: #111;
+}
+* {
+  box-sizing: border-box;
+}
+/* do not force 100% height; allow document to grow with content */
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  color: var(--text);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* keep content top-aligned so height is responsive */
+  background: #f6f6f6;
+  padding: 28px 18px;
+}
+.article-wrap {
+  max-width: var(--page-width);
+  width: 100%;
+  background: #fff;
+  border: 2px solid #111;
+  padding: 40px 48px 48px 48px;
+}
+header hr {
+  border: 0;
+  border-top: 2px solid #222;
+  margin: 0 0 18px 0;
+  width: 66%;
+}
+header h1 {
+  font-size: 34px;
+  margin: 18px 0 6px 0;
+}
+header .profile-title {
+  color: var(--accent);
+  margin: 0 0 14px 0;
+  font-weight: 600;
+}
+header .profile-summary {
+  margin: 8px 0 14px 0;
+  color: #333;
+  max-width: 68%;
+  line-height: 1.4;
+}
+address {
+  font-style: normal;
+  color: #222;
+  margin-bottom: 22px;
+}
+address a {
+  color: inherit;
+  text-decoration: none;
+}
+/* location line below address */
+.location {
+  margin: 0 0 18px 0;
+  color: #222;
+  font-size: 0.95rem;
+}
+section {
+  margin: 20px 0;
+}
+section h2 {
+  color: var(--accent);
+  font-size: 15px;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+section h3 {
+  color: var(--link);
+  font-size: 15px;
+  margin: 6px 0;
+}
+ul {
+  margin: 8px 0 0 18px;
+}
+li {
+  margin: 8px 0;
+}
+footer {
+  margin-top: 28px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Make printable: use white background and remove page background padding */
+@media print {
+  body {
+    background: transparent;
+    padding: 0;
+  }
+  .article-wrap {
+    border: 1px solid #111;
+    padding: 28px;
+    margin: 0;
+    width: 100%;
+    box-shadow: none;
+  }
+}
